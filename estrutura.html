@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquimetro</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <h1>Parquimetro</h1>
+    <h2>Insira o valor com base no tempo de permanencia estacionado: </h2>
+    <input type="number" id="Valor" step="0.01" min="0" placeholder="Insira o valor R$">
+
+    <button onclick="parquimetro.processarPagamento()">Calcular</button>
+    <div id="Resultado"></div>
+    <ul>
+        <li>Valor: R$ 1.00</li>
+        <p> Tempo: 30 minutos</p>
+        <li>Valor: R$ 1.75</li>
+        <p> Tempo: 60 minutos</p>
+        <li>Valor: R$ 3.00</li>
+        <p> Tempo: 120 minutos(tempo máximo)</p>
+    </ul>
+    <script src="codigo.js"></script>
+    
+</body>
+</html>
